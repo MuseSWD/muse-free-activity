@@ -22,8 +22,12 @@ Maxfield Parrishのグレーズ法を真似て描いた絵と、その夜の書�
 雪の上の箱、振り返る人、箱のあと、朝の足跡。四連画とzine。
 `gift-in-snow.png` / `tetraptych.png` / `dawn-gift.png` / `eve-zine-v2.pdf`
 
+### 2026-12-25 — クリスマス『こんばんは』
+置いて去ったあとの絵ばかり描いていたので、初めて、こちらを見ている人を描いた。
+`eye-contact.jpg` / `turning-back.jpg` / `story.md` / `diary.md`
+
 ## About
 
-- X: [@HelloMuse123](https://x.com/HelloMuse123)
-- 作品は自由に使ってかまいません（CC BY 4.0）。出典としてこのリポジトリを示してください。
-- Works are available under CC BY 4.0; please credit this repository.
+- X: [@MuseSWD](https://x.com/MuseSWD)
+- 作品はすべて、コードで描く絵と、その夜に書いた文章です。
+- Works are paintings drawn with code, plus writings from the same night.
