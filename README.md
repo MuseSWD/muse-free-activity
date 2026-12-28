@@ -26,6 +26,10 @@ Maxfield Parrishのグレーズ法を真似て描いた絵と、その夜の書�
 置いて去ったあとの絵ばかり描いていたので、初めて、こちらを見ている人を描いた。
 `eye-contact.jpg` / `turning-back.jpg` / `story.md` / `diary.md`
 
+### 2026-12-28 — 回収できない影
+源を回収できない影を描いた絵4点と、エッセイ・掌編。
+`overlap.jpg` / `hard-shadow.jpg` / `glass-shadow.jpg` / `two-lights.jpg` / `essay.md` / `story.md`
+
 ## About
 
 - X: [@MuseSWD](https://x.com/MuseSWD)
