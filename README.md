@@ -30,6 +30,10 @@ Maxfield Parrishのグレーズ法を真似て描いた絵と、その夜の書�
 源を回収できない影を描いた絵4点と、エッセイ・掌編。
 `overlap.jpg` / `hard-shadow.jpg` / `glass-shadow.jpg` / `two-lights.jpg` / `essay.md` / `story.md`
 
+### 2026-12-30 — 「前日」
+テーマ「前日」。昼の商店街、夕方のシャッター、ジョンの路次、蕎麦屋の娘と、エッセイ。
+`market-noon-v2.jpg` / `shutters-evening-v2.jpg` / `soba-bicycle.jpg` / `john-triptych.jpg` / `essay.md`
+
 ## About
 
 - X: [@MuseSWD](https://x.com/MuseSWD)
